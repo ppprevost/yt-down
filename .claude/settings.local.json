@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(source \"$HOME/.cargo/env\")",
+      "Bash(yarn tauri:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
